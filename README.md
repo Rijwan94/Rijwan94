@@ -1,6 +1,6 @@
 # Hi, I'm Rijwan Adil Shaikh 👋
 
-**Data Scientist | Machine Learning Engineer | Enterprise ETL & Data Ops Specialist**  
+**Data Scientist | Machine Learning Engineer | Enterprise ETL & Data Ops Specialist**
 📍 Pune, Maharashtra, India &nbsp;|&nbsp; 📧 [Rijwan_shaikh@outlook.com](mailto:Rijwan_shaikh@outlook.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/RijwanShaikh) &nbsp;|&nbsp; 📊 [Live Power BI Portfolio](https://app.powerbi.com/view?r=eyJrIjoiYTNhMmRjZjYtOGJjNS00Mzg2LTk5OTItODE5ZDhjMjNjNmFlIiwidCI6ImYzYjUwNzIzLWM3MjktNGVmMC04NmExLWE2MmU2MmQwZjU1YyJ9)
 
 ---
@@ -9,6 +9,25 @@
 - **3 Years of Production Enterprise Data Experience (Mar 2023 – Mar 2026):** Supported PepsiCo's mission-critical **STAR2 (Sales Tracking & Reporting System 2)** via TCS (Software Engineer via PCT Consulting) — managing **Informatica PowerCenter 10.2**, **Oracle 11g ODS/EDW SQL**, **Control-M 22x7 batch scheduling (8 AM CST SLA)**, and **ServiceNow P1–P4 ITSM** with **zero missed Period Closes in 3 years**.
 - **IIT Patna Accredited Fellowship & AlmaBetter Full Stack DS & AI (2026):** Completed **800+ hours of coding** and **50+ projects & assessments** across Python, SQL, Applied Statistics, BI Storytelling, Machine Learning, and Agentic AI Engineering.
 - **What I Build:** Production-style ML forecasting pipelines (`trade_ml`, `Algo_trading`), end-to-end regression/classification systems, normalized 37-table relational schemas, and interactive Power BI / Dash dashboards.
+
+---
+
+## 🛠️ Tech I work with
+
+**Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle_11g-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+
+**ML / GenAI:** ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG_Pipelines-6D28D9?style=for-the-badge) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-0F766E?style=for-the-badge)
+
+**Data & Viz:** ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+
+**API & Infra:** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+## 🚀 Featured Production Projects
+- **[Credit Card Fraud Detection API](https://github.com/Rijwan94/fraud-detection-mlflow-api)** — `PR-AUC 0.8059`, 3-tier `APPROVE/OTP_CHECK/BLOCK` routing, FastAPI + `pytest` + Docker
+- **[Enterprise RAG Copilot](https://github.com/Rijwan94/enterprise-rag-copilot)** — Citation-grounded RAG (`Recall@3 100%`, `MRR 0.9500`) · **[Live Demo](https://enterprise-rag-copilot-j4ik.onrender.com)**
+- **[Agentic SQL & Root-Cause Copilot](https://github.com/Rijwan94/agentic-sql-rca-copilot)** — 3-node read-only SQL RCA workflow with guardrails & trace
+- **[Yes Bank ML Inference API](https://github.com/Rijwan94/ml-inference-fastapi-docker)** — Leak-free audit, FastAPI + Docker + **Green CI**
+- **[PySpark EDW Reconciliation](https://github.com/Rijwan94/pyspark-edw-reconciliation)** — `Stage -> Validated -> Core -> Data Mart` + `NULL`-logic fix
 
 ---
 
