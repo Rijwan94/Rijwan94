@@ -23,6 +23,7 @@
 **API & Infra:** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ## 🚀 Featured Production Projects
+- **[PyFlow Studio (`pyflow-ml-studio`)](https://github.com/Rijwan94/pyflow-ml-studio)** — Interactive Python, Data Science & ML Learning Lab: 36-lesson A-to-Z Python, EDA, Applied Stats, ML (`OLS`, `PR-AUC`) & MLOps lab with custom JS interpreter, plain-English step-by-step TV visualizer, collapsible UI, React 19/TypeScript & multi-stage Docker · **[Live App](https://pyflow-ml-studio.onrender.com)**
 - **[Credit Card Fraud Detection API](https://github.com/Rijwan94/fraud-detection-mlflow-api)** — `PR-AUC 0.8059`, 3-tier `APPROVE/OTP_CHECK/BLOCK` routing, FastAPI + `pytest` + Docker
 - **[Enterprise RAG Copilot](https://github.com/Rijwan94/enterprise-rag-copilot)** — Citation-grounded RAG (`Recall@3 100%`, `MRR 0.9500`) · **[Live Demo](https://enterprise-rag-copilot-j4ik.onrender.com)**
 - **[Agentic SQL & Root-Cause Copilot](https://github.com/Rijwan94/agentic-sql-rca-copilot)** — 3-node read-only SQL RCA workflow with guardrails & trace
@@ -43,6 +44,12 @@
 
 | Project | Domain & Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **`pyflow-ml-studio`** (PyFlow Studio) | Interactive Python, DS, ML & MLOps • React 19, TypeScript, Docker | 36-lesson A-to-Z Python, EDA, Applied Stats, ML (`OLS`, `PR-AUC`) & MLOps lab with custom JS interpreter, plain-English step-by-step TV visualizer & collapsible studio UI | [Repo](https://github.com/Rijwan94/pyflow-ml-studio) • [Live App](https://pyflow-ml-studio.onrender.com) |
+| **`enterprise-rag-copilot`** | GenAI & RAG • FastAPI, Docker | Citation-grounded RAG pipeline (`Recall@3 100%`, `MRR 0.9500`) | [Repo](https://github.com/Rijwan94/enterprise-rag-copilot) • [Live Demo](https://enterprise-rag-copilot-j4ik.onrender.com) |
+| **`fraud-detection-mlflow-api`** | ML Inference & MLOps • FastAPI, MLflow, Pytest, Docker | Credit Card Fraud Detection API (`PR-AUC 0.8059`), 3-tier `APPROVE/OTP_CHECK/BLOCK` routing | [Repo](https://github.com/Rijwan94/fraud-detection-mlflow-api) |
+| **`agentic-sql-rca-copilot`** | Agentic AI & SQL • LangGraph, Read-Only SQL | 3-node read-only SQL root-cause analysis workflow with guardrails & execution trace | [Repo](https://github.com/Rijwan94/agentic-sql-rca-copilot) |
+| **`ml-inference-fastapi-docker`** | ML Inference API • FastAPI, Docker, GitHub Actions | Yes Bank ML Inference API with leak-free audit, Docker container & **Green CI** | [Repo](https://github.com/Rijwan94/ml-inference-fastapi-docker) |
+| **`pyspark-edw-reconciliation`** | Data Engineering • PySpark, EDW | `Stage -> Validated -> Core -> Data Mart` pipeline + `NULL`-logic reconciliation fix | [Repo](https://github.com/Rijwan94/pyspark-edw-reconciliation) |
 | **`trade`** (`trade_ml`) | Quant ML • Python, Pytest | XAUUSD/XAGUSD direction classification & price regression, walk-forward CV, drift scoring & inference cache | [Repo](https://github.com/Rijwan94/trade) |
 | **`Algo_trading`** | Forecasting • Quantile Regression | Multi-pair FX/metals pipeline with leak-free walk-forward splits, slippage backtesting & model registry | [Repo](https://github.com/Rijwan94/Algo_trading) |
 | **`Machine_Learning`** | Supervised ML • Scikit-Learn | **Yes Bank Stock Prediction** (`R² = 0.9798` via GridSearchCV Lasso) & **EUR/USD ML Case Study** (`93.31%` Acc, `0.9801` AUC-ROC) | [Repo](https://github.com/Rijwan94/Machine_Learning) • [Live HTML](https://rijwan94.github.io/HTML_Pages/Regression_Yes_Bank_Stock_Closing_Price_Prediction_Rijwan.html) |
